@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – MapleAssistant</title>
+  <style>
+    :root {
+      --maple: #C0392B;
+      --green: #2E7D32;
+      --bg: #fafafa;
+      --text: #222;
+      --muted: #555;
+      --border: #ddd;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .container { max-width: 760px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2.5rem; }
+    header h1 { font-size: 1.8rem; color: var(--maple); }
+    header p { color: var(--muted); font-size: 0.9rem; margin-top: 0.4rem; }
+    .lang-switch {
+      display: flex;
+      gap: 0.5rem;
+      justify-content: center;
+      margin-bottom: 2rem;
+    }
+    .lang-switch button {
+      padding: 0.4rem 1.2rem;
+      border: 2px solid var(--maple);
+      background: white;
+      color: var(--maple);
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: all 0.15s;
+    }
+    .lang-switch button.active {
+      background: var(--maple);
+      color: white;
+    }
+    section { display: none; }
+    section.active { display: block; }
+    h2 {
+      font-size: 1.2rem;
+      color: var(--green);
+      margin: 2rem 0 0.5rem;
+      border-left: 3px solid var(--green);
+      padding-left: 0.7rem;
+    }
+    p { margin: 0.5rem 0; color: var(--text); }
+    ul { margin: 0.5rem 0 0.5rem 1.5rem; }
+    li { margin: 0.3rem 0; }
+    a { color: var(--maple); }
+    .card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      margin: 1rem 0;
+    }
+    .highlight {
+      background: #f0f8f0;
+      border-left: 4px solid var(--green);
+      padding: 0.8rem 1rem;
+      border-radius: 0 6px 6px 0;
+      margin: 1rem 0;
+      font-weight: 500;
+      color: var(--green);
+    }
+    footer { text-align: center; color: var(--muted); font-size: 0.85rem; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <h1>🍁 MapleAssistant</h1>
+    <p>Privacy Policy / Politique de confidentialité</p>
+  </header>
+
+  <div class="lang-switch">
+    <button class="active" onclick="setLang('en')">English</button>
+    <button onclick="setLang('fr')">Français</button>
+  </div>
+
+  <!-- ===== ENGLISH ===== -->
+  <section id="en" class="active">
+
+    <div class="highlight">
+      Short version: MapleAssistant does not collect, store, or share any personal data. Everything stays on your device.
+    </div>
+
+    <div class="card">
+      <p><strong>Effective date:</strong> March 9, 2026</p>
+      <p><strong>App name:</strong> MapleAssistant</p>
+      <p><strong>Developer:</strong> [YOUR NAME]</p>
+      <p><strong>Contact:</strong> <a href="mailto:[YOUR EMAIL]">[YOUR EMAIL]</a></p>
+    </div>
+
+    <h2>1. What data we collect</h2>
+    <p>MapleAssistant does <strong>not</strong> collect any personal data. Specifically:</p>
+    <ul>
+      <li>No account registration or login</li>
+      <li>No name, email address, or other identifying information</li>
+      <li>No usage analytics or crash reporting sent to external servers</li>
+      <li>No advertising identifiers</li>
+    </ul>
+
+    <h2>2. Data stored on your device</h2>
+    <p>The following information is saved <strong>locally on your device only</strong> using an on-device SQLite database. It never leaves your phone:</p>
+    <ul>
+      <li><strong>Collection logs</strong> — dates, volumes (liters or gallons), and sap quality you enter manually</li>
+      <li><strong>App settings</strong> — your chosen location coordinates, notification time, preferred language, and unit preferences</li>
+    </ul>
+    <p>This data is deleted when you uninstall the app, or when you use the "Reset data" option in Settings.</p>
+
+    <h2>3. Weather data (third-party service)</h2>
+    <p>To provide sap-flow forecasts, the app makes requests to <strong>Open-Meteo</strong> (<a href="https://open-meteo.com" target="_blank">open-meteo.com</a>), a free, open-source weather API.</p>
+    <ul>
+      <li>The request includes your configured <strong>geographic coordinates</strong> (latitude and longitude) to retrieve a local forecast</li>
+      <li>No personal identifiers are sent — only the coordinates</li>
+      <li>Open-Meteo is a GDPR-compliant service that does not store or sell user data. See their privacy policy at <a href="https://open-meteo.com/en/terms" target="_blank">open-meteo.com/en/terms</a></li>
+    </ul>
+    <p>If you use the location search feature, the app also contacts the <strong>Open-Meteo Geocoding API</strong> (<a href="https://geocoding-api.open-meteo.com" target="_blank">geocoding-api.open-meteo.com</a>) with the place name you type.</p>
+
+    <h2>4. Notifications</h2>
+    <p>MapleAssistant sends <strong>local push notifications</strong> (morning forecast alerts, urgency alerts). These are scheduled entirely on your device and are not routed through any external notification server. No notification content is transmitted off your device.</p>
+    <p>You can disable notifications at any time in your device's system settings.</p>
+
+    <h2>5. Location access</h2>
+    <p>The app uses a <strong>manually entered or searched location</strong>. It does <strong>not</strong> request access to your device's GPS or live location. The coordinates stored are only those you explicitly configure in Settings.</p>
+
+    <h2>6. Children's privacy</h2>
+    <p>MapleAssistant is not directed at children under 13. We do not knowingly collect data from children.</p>
+
+    <h2>7. Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be posted at the same URL with a new effective date. Continued use of the app after changes constitutes acceptance.</p>
+
+    <h2>8. Contact</h2>
+    <p>Questions about this privacy policy? Contact us at: <a href="mailto:[YOUR EMAIL]">[YOUR EMAIL]</a></p>
+
+  </section>
+
+  <!-- ===== FRANÇAIS ===== -->
+  <section id="fr">
+
+    <div class="highlight">
+      En bref : MapleAssistant ne collecte, ne stocke et ne partage aucune donnée personnelle. Tout reste sur votre appareil.
+    </div>
+
+    <div class="card">
+      <p><strong>Date d'entrée en vigueur :</strong> 9 mars 2026</p>
+      <p><strong>Nom de l'application :</strong> MapleAssistant</p>
+      <p><strong>Développeur :</strong> [VOTRE NOM]</p>
+      <p><strong>Contact :</strong> <a href="mailto:[VOTRE COURRIEL]">[VOTRE COURRIEL]</a></p>
+    </div>
+
+    <h2>1. Données collectées</h2>
+    <p>MapleAssistant ne collecte <strong>aucune donnée personnelle</strong>. Plus précisément :</p>
+    <ul>
+      <li>Aucun compte utilisateur ni connexion requise</li>
+      <li>Aucun nom, adresse courriel ou autre information identificatrice</li>
+      <li>Aucune analytique d'utilisation ni rapport de plantage envoyé à des serveurs externes</li>
+      <li>Aucun identifiant publicitaire</li>
+    </ul>
+
+    <h2>2. Données stockées sur votre appareil</h2>
+    <p>Les informations suivantes sont enregistrées <strong>localement sur votre appareil uniquement</strong>, dans une base de données SQLite. Elles ne quittent jamais votre téléphone :</p>
+    <ul>
+      <li><strong>Historique des collectes</strong> — dates, volumes (litres ou gallons) et qualité de l'eau d'érable que vous saisissez manuellement</li>
+      <li><strong>Paramètres de l'application</strong> — coordonnées géographiques configurées, heure de notification, langue préférée et unités de mesure</li>
+    </ul>
+    <p>Ces données sont supprimées lors de la désinstallation de l'application ou via l'option « Réinitialiser les données » dans les paramètres.</p>
+
+    <h2>3. Données météorologiques (service tiers)</h2>
+    <p>Pour fournir des prévisions de coulée, l'application effectue des requêtes vers <strong>Open-Meteo</strong> (<a href="https://open-meteo.com" target="_blank">open-meteo.com</a>), une API météorologique libre et gratuite.</p>
+    <ul>
+      <li>La requête inclut vos <strong>coordonnées géographiques</strong> (latitude et longitude) configurées dans l'application</li>
+      <li>Aucun identifiant personnel n'est transmis — seulement les coordonnées</li>
+      <li>Open-Meteo est un service conforme au RGPD qui ne stocke ni ne vend de données utilisateurs. Voir leur politique à <a href="https://open-meteo.com/en/terms" target="_blank">open-meteo.com/en/terms</a></li>
+    </ul>
+    <p>Si vous utilisez la recherche de localité, l'application contacte aussi l'<strong>API de géocodage d'Open-Meteo</strong> (<a href="https://geocoding-api.open-meteo.com" target="_blank">geocoding-api.open-meteo.com</a>) avec le nom de lieu que vous saisissez.</p>
+
+    <h2>4. Notifications</h2>
+    <p>MapleAssistant envoie des <strong>notifications locales</strong> (alerte matinale de prévision, alerte d'urgence). Ces notifications sont planifiées entièrement sur votre appareil et ne transitent par aucun serveur externe. Aucun contenu de notification n'est transmis hors de votre appareil.</p>
+    <p>Vous pouvez désactiver les notifications à tout moment dans les paramètres système de votre appareil.</p>
+
+    <h2>5. Accès à la localisation</h2>
+    <p>L'application utilise une <strong>localisation saisie ou recherchée manuellement</strong>. Elle <strong>ne demande pas</strong> l'accès au GPS ou à la localisation en temps réel de l'appareil. Les coordonnées stockées sont uniquement celles que vous configurez explicitement dans les paramètres.</p>
+
+    <h2>6. Protection des mineurs</h2>
+    <p>MapleAssistant ne s'adresse pas aux enfants de moins de 13 ans. Nous ne collectons sciemment aucune donnée provenant d'enfants.</p>
+
+    <h2>7. Modifications de cette politique</h2>
+    <p>Toute modification de cette politique sera publiée à la même adresse URL avec une nouvelle date d'entrée en vigueur. La poursuite de l'utilisation de l'application après les modifications vaut acceptation.</p>
+
+    <h2>8. Contact</h2>
+    <p>Des questions sur cette politique de confidentialité ? Contactez-nous à : <a href="mailto:[VOTRE COURRIEL]">[VOTRE COURRIEL]</a></p>
+
+  </section>
+
+  <footer>
+    <p>MapleAssistant &copy; 2026 [YOUR NAME] — All rights reserved / Tous droits réservés</p>
+  </footer>
+
+</div>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+    document.querySelectorAll('.lang-switch button').forEach(b => b.classList.remove('active'));
+    document.getElementById(lang).classList.add('active');
+    event.target.classList.add('active');
+  }
+</script>
+</body>
+</html>
